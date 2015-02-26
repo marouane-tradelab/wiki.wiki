@@ -1,6 +1,6 @@
-**User Docs**
+**Tech doc**
 
-* [[List of Strategies]]
+* [[analyse.py]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Help Topics]]
 * [[External Resources]]
