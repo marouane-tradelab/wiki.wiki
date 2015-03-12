@@ -14,6 +14,7 @@
 
 **Project Resources**
 
+* [[/pdfs/spark.pdf]]
 * [[Changelog]]
 * [[Philosophy]]
 * [Mailing List](http://groups.google.com/group/omniauth)
