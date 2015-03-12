@@ -11,7 +11,7 @@ This wiki is the main source of documentation for all projects.
 | Introducing Infra - why we built it and what it does | About our projects, ... | A step-by-step guide to running Snowplow | Detailed technical documentation |
 
 ## Questions or need help?
-
+[[/pdfs/spark.pdf]]
 Send us an email.
 
 [website]: http://google.com
