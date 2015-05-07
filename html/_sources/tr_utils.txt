@@ -1,0 +1,7 @@
+tr_utils module
+===============
+
+.. automodule:: tr_utils
+    :members:
+    :undoc-members:
+    :show-inheritance:

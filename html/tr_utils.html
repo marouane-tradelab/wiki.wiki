@@ -1,0 +1,676 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    
+    <title>tr_utils module &mdash; Ab_test 0.1 documentation</title>
+    
+    <link rel="stylesheet" href="_static/default.css" type="text/css" />
+    <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+    
+    <script type="text/javascript">
+      var DOCUMENTATION_OPTIONS = {
+        URL_ROOT:    './',
+        VERSION:     '0.1',
+        COLLAPSE_INDEX: false,
+        FILE_SUFFIX: '.html',
+        HAS_SOURCE:  true
+      };
+    </script>
+    <script type="text/javascript" src="_static/jquery.js"></script>
+    <script type="text/javascript" src="_static/underscore.js"></script>
+    <script type="text/javascript" src="_static/doctools.js"></script>
+    <link rel="top" title="Ab_test 0.1 documentation" href="index.html" /> 
+  </head>
+  <body>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li><a href="index.html">Ab_test 0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body">
+            
+  <div class="section" id="module-tr_utils">
+<span id="tr-utils-module"></span><h1>tr_utils module<a class="headerlink" href="#module-tr_utils" title="Permalink to this headline">¶</a></h1>
+<dl class="function">
+<dt id="tr_utils.addToSet">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">addToSet</tt><big>(</big><em>dico</em>, <em>hfield</em>, <em>val</em><big>)</big><a class="headerlink" href="#tr_utils.addToSet" title="Permalink to this definition">¶</a></dt>
+<dd><p>update dict value of a given key: add value  to the the set</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>dico</strong> (<em>dict</em>) &#8211; input dict</li>
+<li><strong>hfield</strong> (<em>str</em>) &#8211; key to update - the type of value should be set</li>
+<li><strong>val</strong> (<em>obj</em>) &#8211; value to add</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">None, Only update the given dict</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">None</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.alphaNum">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">alphaNum</tt><big>(</big><em>text</em><big>)</big><a class="headerlink" href="#tr_utils.alphaNum" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns Function to replace all non Alpha-Numeric characters in a string by &#8220;_&#8221; and make it lowercase.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>text</strong> (<em>str</em>) &#8211; input text</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">formated text</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.data_MD5">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">data_MD5</tt><big>(</big><em>data</em><big>)</big><a class="headerlink" href="#tr_utils.data_MD5" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns MD5 unique representation</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>data</strong> (<a href="#id1"><span class="problematic" id="id2">*</span></a>tuple) &#8211; (sequence of items)</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">MD5 unique representation</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.flatten_result">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">flatten_result</tt><big>(</big><em>dico</em><big>)</big><a class="headerlink" href="#tr_utils.flatten_result" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns flattened dict</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>dico</strong> (<em>dict</em>) &#8211; input dict</li>
+<li><strong>hfield</strong> (<em>str</em>) &#8211; key to update</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">flattened dict</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">dict</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.getFloat">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">getFloat</tt><big>(</big><em>x</em><big>)</big><a class="headerlink" href="#tr_utils.getFloat" title="Permalink to this definition">¶</a></dt>
+<dd><p>convert str to float . return 0 if fails</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>x</strong> (<em>str</em>) &#8211; string</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">float value</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">float</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.getInt">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">getInt</tt><big>(</big><em>x</em><big>)</big><a class="headerlink" href="#tr_utils.getInt" title="Permalink to this definition">¶</a></dt>
+<dd><p>convert str to int . return 0 if fails</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>x</strong> (<em>str</em>) &#8211; string</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">int value</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">int</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.getLocalDate">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">getLocalDate</tt><big>(</big><em>utc_datetime</em><big>)</big><a class="headerlink" href="#tr_utils.getLocalDate" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns local date.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>utc_datetime</strong> (<em>datetime</em>) &#8211; UTC datetime format</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">local date.</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">datetime</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.getLocalDate2">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">getLocalDate2</tt><big>(</big><em>utc_datetime</em><big>)</big><a class="headerlink" href="#tr_utils.getLocalDate2" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns local date.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>utc_datetime</strong> (<em>datetime</em>) &#8211; UTC datetime format</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">local date.</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">datetime</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_day_from_tm">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_day_from_tm</tt><big>(</big><em>when</em><big>)</big><a class="headerlink" href="#tr_utils.get_day_from_tm" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns get the day from timestamp.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>when</strong> (<em>str</em>) &#8211; timestamp</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">day</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_head">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_head</tt><big>(</big><em>ty</em><big>)</big><a class="headerlink" href="#tr_utils.get_head" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns dict that containt the matching between the index and column name</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>ty</strong> (<em>str</em>) &#8211; type of log (imp,exp,convr,xconv,seg,fseg,click,)</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">matching dict</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">dict</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Examples:</th><td class="field-body"></td>
+</tr>
+</tbody>
+</table>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_head</span><span class="p">(</span><span class="s">&#39;imp&#39;</span><span class="p">)</span>
+<span class="go">[&#39;2015-05-04&#39;, &#39;2015-05-05&#39;, &#39;2015-05-06&#39;, &#39;2015-05-07&#39;]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_path">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_path</tt><big>(</big><em>adv</em>, <em>day</em>, <em>pattern</em><big>)</big><a class="headerlink" href="#tr_utils.get_path" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns path to be used for sparkContext.textFile</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>adv</strong> (<em>str or list</em>) &#8211; advertiser id or list of ids</li>
+<li><strong>day</strong> (<em>str or list</em>) &#8211; date or lists of dates</li>
+<li><strong>pattern</strong> (<em>str</em>) &#8211; pattern that file should match</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">path to files to load</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first">str</p>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Examples:</th><td class="field-body"></td>
+</tr>
+</tbody>
+</table>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_path</span><span class="p">(</span><span class="s">&#39;123456&#39;</span><span class="p">,</span><span class="s">&#39;2015-05-05&#39;</span><span class="p">,</span><span class="s">&#39;imp*</span>
+<span class="go">&#39;gs://gcppanel/all_panels/123456/2015-05-05/imp*&#39;</span>
+</pre></div>
+</div>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_path</span><span class="p">([</span><span class="s">&#39;123456&#39;</span><span class="p">,</span><span class="s">&#39;987654&#39;</span><span class="p">],[</span><span class="s">&#39;2015-05-05&#39;</span><span class="p">],</span><span class="s">&#39;*conv*&#39;</span><span class="p">)</span>
+<span class="go">&#39;gs://gcppanel/all_panels/123456/2015-05-05/*conv*,gs://gcppanel/all_panels/987654/2015-05-05/*conv*&#39;</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_path_adv">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_path_adv</tt><big>(</big><em>adv</em>, <em>day</em>, <em>pattern</em><big>)</big><a class="headerlink" href="#tr_utils.get_path_adv" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_path_day">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_path_day</tt><big>(</big><em>adv</em>, <em>day</em>, <em>pattern</em><big>)</big><a class="headerlink" href="#tr_utils.get_path_day" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.get_period">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">get_period</tt><big>(</big><em>start=None</em>, <em>end=None</em>, <em>periods=None</em><big>)</big><a class="headerlink" href="#tr_utils.get_period" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns date range between two dates or x day before/after a date</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>start</strong> (<em>str</em>) &#8211; start date</li>
+<li><strong>end</strong> (<em>str</em>) &#8211; end date</li>
+<li><strong>periods</strong> (<em>int</em>) &#8211; The periods</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">date range ( list of dates)</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first">list of str</p>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Examples:</th><td class="field-body"></td>
+</tr>
+</tbody>
+</table>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_period</span><span class="p">(</span><span class="n">start</span><span class="o">=</span><span class="s">&#39;2015-05-04&#39;</span><span class="p">,</span><span class="n">end</span><span class="o">=</span><span class="s">&#39;2015-05-07&#39;</span><span class="p">)</span>
+<span class="go">[&#39;2015-05-04&#39;, &#39;2015-05-05&#39;, &#39;2015-05-06&#39;, &#39;2015-05-07&#39;]</span>
+</pre></div>
+</div>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_period</span><span class="p">(</span><span class="n">start</span><span class="o">=</span><span class="s">&#39;2015-05-04&#39;</span><span class="p">,</span><span class="n">periods</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="go">[&#39;2015-05-04&#39;, &#39;2015-05-05&#39;, &#39;2015-05-06&#39;, &#39;2015-05-07&#39;]</span>
+</pre></div>
+</div>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">tr_utils</span><span class="o">.</span><span class="n">get_period</span><span class="p">(</span><span class="n">end</span><span class="o">=</span><span class="s">&#39;2015-05-07&#39;</span><span class="p">,</span><span class="n">periods</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="go">[&#39;2015-05-04&#39;, &#39;2015-05-05&#39;, &#39;2015-05-06&#39;, &#39;2015-05-07&#39;]</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">this function uses pandas.date_range</p>
+</div>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.hincrby">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">hincrby</tt><big>(</big><em>dico</em>, <em>hfield</em>, <em>val</em><big>)</big><a class="headerlink" href="#tr_utils.hincrby" title="Permalink to this definition">¶</a></dt>
+<dd><p>update dict value of a given key : add val to the actual value</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>dico</strong> (<em>dict</em>) &#8211; input dict</li>
+<li><strong>hfield</strong> (<em>str</em>) &#8211; key to update</li>
+<li><strong>val</strong> (<em>int,float</em>) &#8211; value to add</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">None, Only update the given dict</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">None</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.indic">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">indic</tt><big>(</big><em>dico</em>, <em>hfield</em><big>)</big><a class="headerlink" href="#tr_utils.indic" title="Permalink to this definition">¶</a></dt>
+<dd><p>update dict value of a given key : the value should be 1</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>dico</strong> (<em>dict</em>) &#8211; input dict</li>
+<li><strong>hfield</strong> (<em>str</em>) &#8211; key to update</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">None, Only update the given dict</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">None</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.it_style">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">it_style</tt><big>(</big><em>tm_it</em><big>)</big><a class="headerlink" href="#tr_utils.it_style" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns convert str to it style.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>tm_it</strong> (<em>str</em>) &#8211; timestamp</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">timestamp</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.rdd_to_csv">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">rdd_to_csv</tt><big>(</big><em>rdd</em>, <em>head</em><big>)</big><a class="headerlink" href="#tr_utils.rdd_to_csv" title="Permalink to this definition">¶</a></dt>
+<dd><p>map RDD with csv format</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>rdd</strong> (<em>RDD of dicts</em>) &#8211; input rdd</li>
+<li><strong>header</strong> &#8211; ordered list of columns to write</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">converted RDD</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">RDD of str</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.read_file">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">read_file</tt><big>(</big><em>sc</em>, <em>path</em><big>)</big><a class="headerlink" href="#tr_utils.read_file" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.read_obj">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">read_obj</tt><big>(</big><em>obj</em>, <em>path</em>, <em>load_func='textFile'</em><big>)</big><a class="headerlink" href="#tr_utils.read_obj" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.read_panels">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">read_panels</tt><big>(</big><em>sc</em>, <em>advs</em>, <em>days</em>, <em>pattern</em>, <em>safe=False</em><big>)</big><a class="headerlink" href="#tr_utils.read_panels" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns RDD containing the matrice panel</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>sc</strong> (<em>SparKContext</em>) &#8211; sparkContext</li>
+<li><strong>adv</strong> (<em>str or list</em>) &#8211; advertiser id or list of ids</li>
+<li><strong>day</strong> (<em>str or list</em>) &#8211; date or lists of dates</li>
+<li><strong>pattern</strong> (<em>str</em>) &#8211; pattern that file should match</li>
+<li><strong>safe</strong> &#8211; read file in safe mode ie: be sure that the file exists and not empty</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">RDD containing matrice panel</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">RDD of str</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.read_panels_as_dicts">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">read_panels_as_dicts</tt><big>(</big><em>sc</em>, <em>advs</em>, <em>days</em>, <em>ty</em>, <em>safe=False</em><big>)</big><a class="headerlink" href="#tr_utils.read_panels_as_dicts" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns RDD containing the matrice panel as dicts</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>sc</strong> (<em>SparKContext</em>) &#8211; sparkContext</li>
+<li><strong>adv</strong> (<em>str or list</em>) &#8211; advertiser id or list of ids</li>
+<li><strong>day</strong> (<em>str or list</em>) &#8211; date or lists of dates</li>
+<li><strong>ty</strong> (<em>str</em>) &#8211; type of log</li>
+<li><strong>safe</strong> &#8211; read file in safe mode ie: be sure that the file exists and not empty</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">RDD containing matrice panel</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">RDD of dict</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.strTimeToDatetime">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">strTimeToDatetime</tt><big>(</big><em>when</em><big>)</big><a class="headerlink" href="#tr_utils.strTimeToDatetime" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns convert str to datetime format.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>when</strong> (<em>str</em>) &#8211; timestamp</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">timestamp.</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">datetime</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.str_to_list">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">str_to_list</tt><big>(</big><em>o</em><big>)</big><a class="headerlink" href="#tr_utils.str_to_list" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.tm_style">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">tm_style</tt><big>(</big><em>tm</em><big>)</big><a class="headerlink" href="#tr_utils.tm_style" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns convert str to tm style.</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>tm</strong> (<em>str</em>) &#8211; timestamp</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">timestamp</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.trans_tm">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">trans_tm</tt><big>(</big><em>tm</em><big>)</big><a class="headerlink" href="#tr_utils.trans_tm" title="Permalink to this definition">¶</a></dt>
+<dd><p>returns get day and datetime obj from str timespar</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><strong>tm</strong> (<em>str</em>) &#8211; timestamp</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">day,tm obj</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body">str,datetime</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.update_dict">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">update_dict</tt><big>(</big><em>x</em>, <em>y</em><big>)</big><a class="headerlink" href="#tr_utils.update_dict" title="Permalink to this definition">¶</a></dt>
+<dd><p>inplace dict update</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>x</strong> (<em>dict</em>) &#8211; input dict 1</li>
+<li><strong>y</strong> (<em>dict</em>) &#8211; input dict 2</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">updated dict</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">dict</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.utcTOlocal_naiveTZ">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">utcTOlocal_naiveTZ</tt><big>(</big><em>utc_datetime</em><big>)</big><a class="headerlink" href="#tr_utils.utcTOlocal_naiveTZ" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.writeRecords">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">writeRecords</tt><big>(</big><em>index</em>, <em>records</em>, <em>header</em><big>)</big><a class="headerlink" href="#tr_utils.writeRecords" title="Permalink to this definition">¶</a></dt>
+<dd><p>Write records CSV lines</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>index</strong> (<em>int</em>) &#8211; index of the partition ( to write header Only in the first partition)</li>
+<li><strong>records</strong> (<em>list of dict</em>) &#8211; records to write</li>
+<li><strong>header</strong> (<em>list of str</em>) &#8211; ordered list of columns to write</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">tab seperated csv format of data with new lines</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">list of str</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+<dl class="function">
+<dt id="tr_utils.write_obj">
+<tt class="descclassname">tr_utils.</tt><tt class="descname">write_obj</tt><big>(</big><em>obj</em>, <em>path</em>, <em>dump_func='saveAsTextFile'</em><big>)</big><a class="headerlink" href="#tr_utils.write_obj" title="Permalink to this definition">¶</a></dt>
+<dd><p>write RDD to a file system - remove file if exists</p>
+<table class="docutils field-list" frame="void" rules="none">
+<col class="field-name" />
+<col class="field-body" />
+<tbody valign="top">
+<tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><ul class="first simple">
+<li><strong>obj</strong> (<em>RDD of str</em>) &#8211; input rdd</li>
+<li><strong>path</strong> (<em>str</em>) &#8211; path of ouptut file</li>
+<li><strong>dump_func</strong> (<em>str</em>) &#8211; save function name : default to saveAsTextFile</li>
+</ul>
+</td>
+</tr>
+<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first">only write the file  - doesnt return any thing</p>
+</td>
+</tr>
+<tr class="field-odd field"><th class="field-name">Return type:</th><td class="field-body"><p class="first last">None</p>
+</td>
+</tr>
+</tbody>
+</table>
+</dd></dl>
+
+</div>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar">
+        <div class="sphinxsidebarwrapper">
+  <h3>This Page</h3>
+  <ul class="this-page-menu">
+    <li><a href="_sources/tr_utils.txt"
+           rel="nofollow">Show Source</a></li>
+  </ul>
+<div id="searchbox" style="display: none">
+  <h3>Quick search</h3>
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" />
+      <input type="submit" value="Go" />
+      <input type="hidden" name="check_keywords" value="yes" />
+      <input type="hidden" name="area" value="default" />
+    </form>
+    <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+    </p>
+</div>
+<script type="text/javascript">$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li><a href="index.html">Ab_test 0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>
+    <div class="footer">
+        &copy; Copyright 2015, ma@tradelab.fr.
+      Created using <a href="http://sphinx-doc.org/">Sphinx</a> 1.2.1.
+    </div>
+  </body>
+</html>
